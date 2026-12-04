@@ -98,6 +98,10 @@ a:hover { color: var(--accent2); }
 .hero h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); max-width: 22ch; margin: 0 auto; font-style: italic; }
 .hero h1 em { color: var(--accent); }
 .hero-sub { margin-top: 1.5rem; color: var(--muted); }
+.doors { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
+.doors .btn { margin-top: 0; }
+.btn.door-kids { background: var(--accent2); }
+.btn.door-kids:hover { background: var(--accent); }
 
 /* spotlight */
 .spotlight { background: var(--bg2); padding: 4rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
